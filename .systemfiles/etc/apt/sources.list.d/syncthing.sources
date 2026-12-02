@@ -1,7 +1,7 @@
 Types: deb
 URIs: https://apt.syncthing.net/
 Suites: syncthing
-Components: stable
+Components: stable-v2
 Architectures: amd64
 Signed-By: -----BEGIN PGP PUBLIC KEY BLOCK-----
  .
