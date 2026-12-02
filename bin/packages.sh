@@ -352,6 +352,7 @@ install swaylock
 install swayidle
 install sway-notification-center
 install wayvnc
+install tigervnc-viewer
 install wl-present
 install kanshi
 install wf-recorder
@@ -395,6 +396,7 @@ install d-feet # Browse DBus
 install dconf-editor # Edit Dconf settings (mostly Gnome stuff)
 install dropbox
 install insync
+install syncthing
 install feh
 install ghex # Hex editor
 install gimp
@@ -470,6 +472,7 @@ install obsidian "$OBSIDIAN" "https://github.com/obsidianmd/obsidian-releases/re
 install obs-studio
 
 install claude-desktop
+install chatgpt
 
 # consider greetd and tuigreet for login manager
 

@@ -28,7 +28,7 @@ get_lastest_tag "$HOME/.local/modules/sway"
 get_lastest_tag "$HOME/.local/modules/alacritty"
 get_lastest_tag "$HOME/.local/modules/SwayNotificationCenter"
 
-get_lastest_tag "$HOME/.local/modules/hyprpicker"
+# get_lastest_tag "$HOME/.local/modules/hyprpicker"
 
 declare -a paths
 
@@ -75,9 +75,8 @@ bash <(curl -s https://raw.githubusercontent.com/borkdude/jet/master/install) /h
 bash <(curl -s https://raw.githubusercontent.com/borkdude/clj-kondo/master/script/install-clj-kondo) --dir /home/juho/bin
 bash <(curl -s https://raw.githubusercontent.com/babashka/babashka/master/install) --dir /home/juho/bin
 bash <(curl -s https://raw.githubusercontent.com/greglook/cljstyle/main/util/install-cljstyle) --dir /home/juho/bin
-bash <(curl -s https://raw.githubusercontent.com/warrensbox/terraform-switcher/release/install.sh) -b /home/juho/bin
 bash <(curl -s https://raw.githubusercontent.com/clojure-lsp/clojure-lsp/master/install) --dir /home/juho/bin
-curl -o- -L https://raw.githubusercontent.com/babashka/bbin/v0.2.4/bbin > ~/.local/bin/bbin && chmod +x ~/.local/bin/bbin
+curl -o- -L https://raw.githubusercontent.com/babashka/bbin/v0.2.5/bbin > ~/.local/bin/bbin && chmod +x ~/.local/bin/bbin
 
 (
 PLATFORM=linux
@@ -105,12 +104,9 @@ chmod +x ~/bin/yt-dlp
 wget https://github.com/ko1nksm/shdotenv/releases/latest/download/shdotenv -O $HOME/.local/bin/shdotenv
 chmod +x $HOME/.local/bin/shdotenv
 
-SOPS_VERSION=$(wget -q -O - https://api.github.com/repos/getsops/sops/releases/latest | jq -r '.name')
-wget -O ~/.local/bin/sops.new "https://github.com/getsops/sops/releases/download/$SOPS_VERSION/sops-$SOPS_VERSION.linux.amd64"
-mv ~/.local/bin/sops.new ~/.local/bin/sops
-chmod +x $HOME/.local/bin/sops
-
-BIN_DIR="$HOME/.local/bin" curl -s https://fluxcd.io/install.sh | bash
+# Remove old
+rm -f /home/juho/bin/tfswitch
+rm -f /home/juho/.local/bin/sops
 
 installfonts.sh
 
