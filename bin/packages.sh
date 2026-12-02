@@ -462,11 +462,11 @@ install tailscale
 install wakeonlan
 install safeeyes
 
-install iriunwebcam
-# install iriunwebcam "2.8.5" "https://iriun.gitlab.io/iriunwebcam-2.8.5.deb"
+# install iriunwebcam
+install iriunwebcam "2.9.3" "https://iriun.com/iriunwebcam-2.9.3.deb"
 # install v4l2loopback-dkms
 
-OBSIDIAN="1.8.9"
+OBSIDIAN="1.15.1"
 install obsidian "$OBSIDIAN" "https://github.com/obsidianmd/obsidian-releases/releases/download/v$OBSIDIAN/obsidian_${OBSIDIAN}_amd64.deb"
 
 install obs-studio
