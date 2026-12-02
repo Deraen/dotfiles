@@ -2,7 +2,9 @@ return {
   {
     'mrjones2014/smart-splits.nvim',
     opts = {
-      at_edge = 'stop',
+      move = {
+        at_edge = 'stop',
+      }
     },
     keys = function(_, opts)
       return {

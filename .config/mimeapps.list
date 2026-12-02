@@ -26,6 +26,7 @@ x-scheme-handler/claude-cli=claude-code-url-handler.desktop
 x-scheme-handler/wowup=wowup.desktop
 x-scheme-handler/codex=chatgpt.desktop
 model/stl=com.prusa3d.PrusaSlicer.desktop
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=libreoffice-calc.desktop
 
 [Added Associations]
 video/quicktime=vlc.desktop;mpv.desktop;
@@ -55,3 +56,4 @@ application/json=org.gnome.gedit.desktop;
 text/plain=org.gnome.gedit.desktop;
 video/x-flv=mpv.desktop;
 model/stl=com.prusa3d.PrusaSlicer.desktop;
+application/vnd.openxmlformats-officedocument.spreadsheetml.sheet=libreoffice-calc.desktop;

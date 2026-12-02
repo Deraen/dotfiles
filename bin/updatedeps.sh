@@ -79,6 +79,21 @@ bash <(curl -s https://raw.githubusercontent.com/warrensbox/terraform-switcher/r
 bash <(curl -s https://raw.githubusercontent.com/clojure-lsp/clojure-lsp/master/install) --dir /home/juho/bin
 curl -o- -L https://raw.githubusercontent.com/babashka/bbin/v0.2.4/bbin > ~/.local/bin/bbin && chmod +x ~/.local/bin/bbin
 
+(
+PLATFORM=linux
+ARCH=amd64
+STATIC=-static
+BASE_URL="https://github.com/weavejester/cljfmt/releases/download"
+VERSION=0.16.6
+URL="${BASE_URL}/${VERSION}/cljfmt-${VERSION}-${PLATFORM}-${ARCH}${STATIC}.tar.gz"
+
+echo -n "Downloading cljfmt binaries... "
+curl -o /tmp/cljfmt.tar.gz -sL "$URL"
+echo "Done"
+
+sudo tar -xzf /tmp/cljfmt.tar.gz -C /home/juho/bin
+)
+
 wget -O ~/bin/nvim.appimage.new https://github.com/neovim/neovim/releases/download/stable/nvim-linux-x86_64.appimage
 mv ~/bin/nvim.appimage.new ~/bin/nvim.appimage
 chmod +x ~/bin/nvim.appimage

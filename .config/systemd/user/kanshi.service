@@ -1,0 +1,10 @@
+[Unit]
+Description=Kanhsi
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/kanshi
+Restart=on-failure
+RestartSec=10
+KillMode=process
+

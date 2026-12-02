@@ -117,8 +117,9 @@ return {
       })
 
       vim.lsp.config('clojure', {
-        -- TODO: Use mason binary?
-        cmd = { 'clojure-lsp' },
+        -- Absolute path: Mason prepends its bin dir to PATH, so plain
+        -- 'clojure-lsp' would resolve to Mason's release build.
+        cmd = { vim.fn.expand('~/bin/clojure-lsp') },
         filetypes = { 'clojure', 'edn' },
         -- cmd = {'/home/juho/Source/clojure-lsp/clojure-lsp'},
         -- cmd = {'clojure-lsp', '--trace-level', 'verbose'},
