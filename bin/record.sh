@@ -4,6 +4,18 @@
 # Open some kind of floating window (so it doens't move anything)
 # so the process can be closed
 
+# Usage: record.sh [--screen]
+#   default:   draw an area to record
+#   --screen:  click a display to record the full screen
+slurp_args=()
+case "$1" in
+  "") ;;
+  --screen) slurp_args=(-o -r) ;;
+  *) echo "Usage: $0 [--screen]" >&2; exit 1 ;;
+esac
+
+geometry=$(slurp "${slurp_args[@]}") || exit 1
+
 name=$(xdg-user-dir VIDEOS)/$(date +'Recording_%s.mp4')
 
 # Keep proper colors
@@ -29,6 +41,6 @@ wf-recorder \
   -r 30 -x yuv420p -p crf=18 -p preset=veryfast -p profile=high \
   -p color_range=tv -p colorspace=bt709 -p color_primaries=bt709 -p color_trc=bt709 \
   -F "crop=trunc(iw/2)*2:trunc(ih/2)*2,scale=w='if($UPSCALE,iw*2,iw)':h='if($UPSCALE,ih*2,ih)':flags=neighbor:out_color_matrix=bt709:out_range=tv,format=yuv420p" \
-  -g "$(slurp)" -f "$name"
+  -g "$geometry" -f "$name"
 
 echo "$name"
