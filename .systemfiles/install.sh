@@ -86,6 +86,7 @@ install "/etc/apparmor.d/local/usr.bin.firefox"
 if [[ $(hostname -s) == "juho-desktop" ]]; then
     install "/etc/apt/apt.conf.d/99amd64v3"
     remove "/etc/X11/xorg.conf.d/metamodes.conf"
+    install "/etc/tlp.d/10-no-sata-runtime-pm.conf"
 fi
 
 if [[ $(hostname -s) =~ juho-laptop ]]; then

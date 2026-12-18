@@ -47,7 +47,7 @@ zmodload zsh/complist
 # Replace next-char binding to trigger menu-complete widget
 bindkey '^f' menu-complete
 # Enable tab etc. to use menu-complete widget instead of list
-set menu_complete
+setopt menu_complete
 # Enable search in menuselect -
 # these both init the search and are used to go forward/backards in the search results.
 bindkey -M menuselect '^F' history-incremental-search-forward

@@ -157,6 +157,7 @@ install lxpolkit
 install tlp
 install httrack
 install moreutils
+install auditd
 
 # Editor
 install python3-msgpack
@@ -486,11 +487,7 @@ if [[ $(hostname -s) == "juho-desktop" ]]; then
         install siril
         install digikam
         install radeontop
-        # install mullvad-vpn
-        # for davinci
-        install mesa-opencl-icd
-        # install kdenlive
-        install davinci-resolve
+        install discord
 fi
 
 # Laptop specific

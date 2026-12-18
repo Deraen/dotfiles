@@ -90,7 +90,7 @@ echo -n "Downloading cljfmt binaries... "
 curl -o /tmp/cljfmt.tar.gz -sL "$URL"
 echo "Done"
 
-sudo tar -xzf /tmp/cljfmt.tar.gz -C /home/juho/bin
+tar -xzf /tmp/cljfmt.tar.gz -C /home/juho/bin
 )
 
 wget -O ~/bin/nvim.appimage.new https://github.com/neovim/neovim/releases/download/stable/nvim-linux-x86_64.appimage
