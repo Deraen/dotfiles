@@ -77,7 +77,9 @@ zstyle ':completion::complete:*' use-cache on
 
 [ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
 
-eval "$(direnv hook zsh)"
+if (( $+commands[direnv] )); then
+  eval "$(direnv hook zsh)"
+fi
 
 # Color commands
 source $HOME/.local/modules/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
@@ -85,3 +87,8 @@ source $HOME/.local/modules/zsh-syntax-highlighting/zsh-syntax-highlighting.zsh
 # zprof
 
 # [ -f ~/.local/bin/mise ] && eval "$(~/.local/bin/mise activate zsh)"
+
+if [[ $TERM == linux ]]; then
+  # console: plain prompt without special glyphs
+  PROMPT='%~ %# '
+fi
